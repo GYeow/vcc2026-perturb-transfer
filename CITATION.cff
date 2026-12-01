@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the relevant datasets listed in the README."
+type: software
+title: "VCC 2026: Perturbation Transfer"
+authors:
+  - family-names: Li
+    given-names: Zehao
+  - family-names: Yao
+    given-names: Manyi
+    website: "https://gyeow.github.io/"
+repository-code: "https://github.com/GYeow/vcc2026-perturb-transfer"
+url: "https://github.com/GYeow/vcc2026-perturb-transfer"
+abstract: "Reference-based prediction of gene expression after CRISPRi perturbations, used by team YaoLi's cell in the 2026 Virtual Cell Challenge final phase."
+keywords:
+  - Virtual Cell Challenge
+  - CRISPRi
+  - perturbation prediction
+  - single-cell RNA-seq

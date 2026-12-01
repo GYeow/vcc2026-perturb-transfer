@@ -1,0 +1,21 @@
+# Local environments and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Data and generated predictions
+data/
+outputs/
+*.h5ad
+*.vcc
+*.npz
+*.npy
+*.zst
+*.summary.json
+*.log
+
+# Local credentials
+.env
+.env.*
